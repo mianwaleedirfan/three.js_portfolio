@@ -1,0 +1,5 @@
+# three.js_portfolio Changelog & Development History
+
+All notable changes and engineering updates are documented here.
+
+- `2025-08-05`: Set up Three.js perspective camera and OrbitControls
