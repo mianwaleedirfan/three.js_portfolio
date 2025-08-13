@@ -6,3 +6,4 @@ All notable changes and engineering updates are documented here.
 - `2025-08-08`: Set up Three.js perspective camera and OrbitControls
 - `2025-08-08`: Add ambient and directional lighting with soft shadows
 - `2025-08-11`: Implement smooth scroll-triggered camera transitions
+- `2025-08-13`: Add ambient and directional lighting with soft shadows
