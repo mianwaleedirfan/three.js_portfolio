@@ -8,3 +8,4 @@ All notable changes and engineering updates are documented here.
 - `2025-08-11`: Implement smooth scroll-triggered camera transitions
 - `2025-08-13`: Add ambient and directional lighting with soft shadows
 - `2025-08-25`: Add interactive particle system responding to mouse cursor
+- `2025-08-29`: Add canvas fallback for lower-end mobile devices
