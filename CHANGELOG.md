@@ -11,3 +11,4 @@ All notable changes and engineering updates are documented here.
 - `2025-08-29`: Add canvas fallback for lower-end mobile devices
 - `2025-08-29`: Add ambient and directional lighting with soft shadows
 - `2025-09-01`: Add canvas fallback for lower-end mobile devices
+- `2025-09-01`: Add canvas fallback for lower-end mobile devices
