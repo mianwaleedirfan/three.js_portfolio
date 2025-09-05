@@ -18,3 +18,4 @@ All notable changes and engineering updates are documented here.
 - `2025-09-04`: Set up Three.js perspective camera and OrbitControls
 - `2025-09-04`: Add interactive particle system responding to mouse cursor
 - `2025-09-04`: Add interactive particle system responding to mouse cursor
+- `2025-09-05`: Add ambient and directional lighting with soft shadows
