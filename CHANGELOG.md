@@ -19,3 +19,4 @@ All notable changes and engineering updates are documented here.
 - `2025-09-04`: Add interactive particle system responding to mouse cursor
 - `2025-09-04`: Add interactive particle system responding to mouse cursor
 - `2025-09-05`: Add ambient and directional lighting with soft shadows
+- `2025-09-05`: Implement custom GLSL vertex and fragment shaders
