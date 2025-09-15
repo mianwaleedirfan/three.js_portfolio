@@ -23,3 +23,4 @@ All notable changes and engineering updates are documented here.
 - `2025-09-11`: Set up Three.js perspective camera and OrbitControls
 - `2025-09-12`: Add interactive particle system responding to mouse cursor
 - `2025-09-15`: Set up Three.js perspective camera and OrbitControls
+- `2025-09-15`: Add canvas fallback for lower-end mobile devices
