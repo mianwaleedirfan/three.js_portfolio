@@ -28,3 +28,4 @@ All notable changes and engineering updates are documented here.
 - `2025-09-17`: Set up Three.js perspective camera and OrbitControls
 - `2025-09-19`: Implement custom GLSL vertex and fragment shaders
 - `2025-09-23`: Fine-tune bloom and tone-mapping post-processing passes
+- `2025-09-23`: Add interactive particle system responding to mouse cursor
