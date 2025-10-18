@@ -42,3 +42,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-13`: Fine-tune bloom and tone-mapping post-processing passes
 - `2025-10-17`: Set up Three.js perspective camera and OrbitControls
 - `2025-10-17`: Optimize 3D mesh polygon count for faster load times
+- `2025-10-18`: Add canvas fallback for lower-end mobile devices
