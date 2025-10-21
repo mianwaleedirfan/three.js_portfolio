@@ -44,3 +44,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-17`: Optimize 3D mesh polygon count for faster load times
 - `2025-10-18`: Add canvas fallback for lower-end mobile devices
 - `2025-10-18`: Fine-tune bloom and tone-mapping post-processing passes
+- `2025-10-21`: Add interactive particle system responding to mouse cursor
