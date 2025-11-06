@@ -51,3 +51,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-30`: Fine-tune bloom and tone-mapping post-processing passes
 - `2025-10-30`: Add ambient and directional lighting with soft shadows
 - `2025-10-31`: Implement custom GLSL vertex and fragment shaders
+- `2025-11-06`: Set up Three.js perspective camera and OrbitControls
