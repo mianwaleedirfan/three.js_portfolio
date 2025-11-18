@@ -53,3 +53,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-31`: Implement custom GLSL vertex and fragment shaders
 - `2025-11-06`: Set up Three.js perspective camera and OrbitControls
 - `2025-11-17`: Add ambient and directional lighting with soft shadows
+- `2025-11-18`: Add canvas fallback for lower-end mobile devices
