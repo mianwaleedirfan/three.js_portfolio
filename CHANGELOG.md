@@ -57,3 +57,4 @@ All notable changes and engineering updates are documented here.
 - `2025-11-24`: Set up Three.js perspective camera and OrbitControls
 - `2025-11-24`: Add canvas fallback for lower-end mobile devices
 - `2025-11-24`: Fine-tune bloom and tone-mapping post-processing passes
+- `2025-11-26`: Fine-tune bloom and tone-mapping post-processing passes
