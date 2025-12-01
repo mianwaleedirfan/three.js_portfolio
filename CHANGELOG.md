@@ -60,3 +60,4 @@ All notable changes and engineering updates are documented here.
 - `2025-11-26`: Fine-tune bloom and tone-mapping post-processing passes
 - `2025-11-26`: Fine-tune bloom and tone-mapping post-processing passes
 - `2025-11-27`: Implement smooth scroll-triggered camera transitions
+- `2025-12-01`: Set up Three.js perspective camera and OrbitControls
