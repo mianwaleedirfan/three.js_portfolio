@@ -65,3 +65,4 @@ All notable changes and engineering updates are documented here.
 - `2025-12-13`: Implement smooth scroll-triggered camera transitions
 - `2025-12-13`: Set up Three.js perspective camera and OrbitControls
 - `2025-12-15`: Add interactive particle system responding to mouse cursor
+- `2025-12-18`: Optimize 3D mesh polygon count for faster load times
